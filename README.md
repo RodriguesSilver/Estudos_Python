@@ -1,4 +1,4 @@
-# 🐍 Python Sandbox — Estudos & Exercícios
+# 🐍 Estudos_Python — Sandbox de Estudos & Exercícios
 
 Repositório sandbox criado para centralizar minha resolução de exercícios, desafios e testes práticos em **Python** e **Programação Orientada a Objetos (POO)**, inspirados nos cursos do professor **Gustavo Guanabara** ([Curso em Vídeo](https://www.cursoemvideo.com/)).
 
@@ -9,12 +9,13 @@ Os arquivos estão organizados diretamente por módulo nas pastas abaixo — bas
 ## 📂 Estrutura do Repositório
 
 ```text
-.
-├── python/
-│   ├── mundo-1-fundamentos/
-│   ├── mundo-2-estruturas-controle/
-│   └── mundo-3-estruturas-compostas/
-├── python-poo/
+Estudos_Python/
+├── Python3/
+│   ├── Mundo1/
+│   ├── Mundo2/
+│   └── Mundo3/
+├── PythonPOO/
+├── .gitignore
 └── README.md
 ```
 
@@ -24,18 +25,18 @@ Os arquivos estão organizados diretamente por módulo nas pastas abaixo — bas
 
 | Módulo | Foco do estudo | Pasta | Status |
 | :--- | :--- | :---: | :---: |
-| **Mundo 1 — Fundamentos** | Primeiros comandos, tipos primitivos, operadores aritméticos, módulos e manipulação de strings | [Acessar](python/mundo-1-fundamentos/) | 🚧 |
-| **Mundo 2 — Estruturas de Controle** | Condições aninhadas (`if`, `elif`, `else`) e laços de repetição (`for`, `while`) | [Acessar](python/mundo-2-estruturas-controle/) | ⏳ |
-| **Mundo 3 — Estruturas Compostas** | Tuplas, listas, dicionários, funções, modularização e tratamento de erros | [Acessar](python/mundo-3-estruturas-compostas/) | ⏳ |
-| **Python POO** | Classes, objetos, atributos, métodos, encapsulamento, herança e polimorfismo | [Acessar](python-poo/) | ⏳ |
+| **Mundo 1 — Fundamentos** | Primeiros comandos, tipos primitivos, operadores aritméticos, módulos e manipulação de strings | [Acessar](Python3/Mundo1/) | 🚧 |
+| **Mundo 2 — Estruturas de Controle** | Condições aninhadas (`if`, `elif`, `else`) e laços de repetição (`for`, `while`) | [Acessar](Python3/Mundo2/) | ⏳ |
+| **Mundo 3 — Estruturas Compostas** | Tuplas, listas, dicionários, funções, modularização e tratamento de erros | [Acessar](Python3/Mundo3/) | ⏳ |
+| **Python POO** | Classes, objetos, atributos, métodos, encapsulamento, herança e polimorfismo | [Acessar](PythonPOO/) | ⏳ |
 
 ---
 
 ## 📊 Progresso Geral
 
-- [ ] Python — Mundo 1: Fundamentos
-- [ ] Python — Mundo 2: Estruturas de Controle
-- [ ] Python — Mundo 3: Estruturas Compostas
+- [ ] Python 3 — Mundo 1: Fundamentos
+- [ ] Python 3 — Mundo 2: Estruturas de Controle
+- [ ] Python 3 — Mundo 3: Estruturas Compostas
 - [ ] Python POO: Programação Orientada a Objetos
 
 ---
@@ -56,3 +57,4 @@ Os arquivos estão organizados diretamente por módulo nas pastas abaixo — bas
 ## 🤖 Uso Seguro e Responsável de IA
 
 Neste repositório, ferramentas de Inteligência Artificial foram utilizadas **exclusivamente para auxílio na produção de textos (como este README) e para tirar dúvidas conceituais** durante os estudos. Toda a lógica, resolução e implementação dos exercícios foram feitas manualmente com foco no aprendizado real.
+````[cite: 2]
