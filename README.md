@@ -25,8 +25,8 @@ Estudos_Python/
 
 | Módulo | Foco do estudo | Pasta | Status |
 | :--- | :--- | :---: | :---: |
-| **Mundo 1 — Fundamentos** | Primeiros comandos, tipos primitivos, operadores aritméticos, módulos e manipulação de strings | [Acessar](Python3/Mundo1/) | 🚧 |
-| **Mundo 2 — Estruturas de Controle** | Condições aninhadas (`if`, `elif`, `else`) e laços de repetição (`for`, `while`) | [Acessar](Python3/Mundo2/) | ⏳ |
+| **Mundo 1 — Fundamentos** | Primeiros comandos, tipos primitivos, operadores aritméticos, módulos e manipulação de strings | [Acessar](Python3/Mundo1/) | ✅ |
+| **Mundo 2 — Estruturas de Controle** | Condições aninhadas (`if`, `elif`, `else`) e laços de repetição (`for`, `while`) | [Acessar](Python3/Mundo2/) | 🚧 |
 | **Mundo 3 — Estruturas Compostas** | Tuplas, listas, dicionários, funções, modularização e tratamento de erros | [Acessar](Python3/Mundo3/) | ⏳ |
 | **Python POO** | Classes, objetos, atributos, métodos, encapsulamento, herança e polimorfismo | [Acessar](PythonPOO/) | ⏳ |
 
