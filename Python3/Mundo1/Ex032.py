@@ -3,6 +3,6 @@ ano = int(input('Digite um ano para saber se ele é bissexto, coloque 0 para col
 if ano == 0:
     ano = date.today().year
 if ano % 4 == 0 and ano % 100 != 0 or ano % 400 == 0:
-    print(f'O ano {ano} é bissexto!')
+    print(f'O ano {ano} É bissexto!')
 else:
-     print(f'O ano {ano} não é bissexto')
+     print(f'O ano {ano} NÃO é bissexto')
